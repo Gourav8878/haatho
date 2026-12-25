@@ -1,0 +1,10 @@
+class: CrowdAnswer
+table: crowd_answer
+fields:
+  checkId: int, relation(parent=crowd_check, onDelete=Cascade)
+  participantId: int, relation(parent=participant, onDelete=Cascade)
+  answer: CheckAnswer
+indexes:
+  crowd_answer_once_idx:
+    fields: checkId, participantId
+    unique: true

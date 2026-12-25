@@ -1,0 +1,7 @@
+enum: Severity
+serialized: byName
+values:
+  - low
+  - medium
+  - high
+  - critical

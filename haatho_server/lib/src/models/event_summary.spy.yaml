@@ -1,0 +1,9 @@
+### Numbers for the end of the event.
+class: EventSummary
+fields:
+  people: int
+  reports: int
+  incidents: int
+  resolved: int
+  ### Median time from the first report to a helper accepting.
+  medianSecondsToHelp: int?

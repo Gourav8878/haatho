@@ -1,0 +1,11 @@
+### A message shown on phones in one zone, or on all of them.
+class: Announcement
+table: announcement
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  zone: String?
+  text: String
+  createdAt: DateTime, default=now
+indexes:
+  announcement_room_idx:
+    fields: roomId

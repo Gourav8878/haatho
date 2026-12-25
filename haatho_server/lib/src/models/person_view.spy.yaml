@@ -1,0 +1,11 @@
+### One dot in the crowd view.
+class: PersonView
+fields:
+  id: int
+  ### Where to draw them. Helpers on a job are shown at the incident.
+  zone: String
+  isHelper: bool
+  isSimulated: bool
+  state: PersonState
+  ### Only filled in for the organiser.
+  nickname: String?

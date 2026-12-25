@@ -1,0 +1,16 @@
+### One line in the live timeline: what people did and what the agent did.
+class: AgentStep
+table: agent_step
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  incidentId: int?
+  kind: StepKind
+  ### Tool name for actions.
+  tool: String?
+  text: String
+  ### The agent's own one-sentence reason.
+  why: String?
+  createdAt: DateTime, default=now
+indexes:
+  agent_step_room_idx:
+    fields: roomId

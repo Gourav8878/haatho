@@ -1,0 +1,17 @@
+### A problem the agent is handling. Several reports can belong to one incident.
+class: Incident
+table: incident
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  title: String
+  zone: String
+  severity: Severity
+  status: IncidentStatus
+  ### Latest one-line status, written by the agent or the organiser.
+  note: String?
+  createdAt: DateTime, default=now
+  firstAcceptedAt: DateTime?
+  resolvedAt: DateTime?
+indexes:
+  incident_room_idx:
+    fields: roomId, status

@@ -1,0 +1,20 @@
+### Someone at the event. Identity is a nickname plus a secret token.
+class: Participant
+table: participant
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  nickname: String
+  ### SHA-256 of the secret token. The token itself is never stored.
+  tokenHash: String?, scope=serverOnly
+  role: ParticipantRole
+  zone: String
+  isHelper: bool, default=false
+  skills: List<String>
+  isSimulated: bool, default=false
+  createdAt: DateTime, default=now
+indexes:
+  participant_token_idx:
+    fields: tokenHash
+    unique: true
+  participant_room_idx:
+    fields: roomId

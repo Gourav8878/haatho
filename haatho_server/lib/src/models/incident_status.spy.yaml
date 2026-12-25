@@ -1,0 +1,5 @@
+enum: IncidentStatus
+serialized: byName
+values:
+  - open
+  - resolved

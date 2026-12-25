@@ -1,0 +1,15 @@
+### One message from one person saying something is wrong.
+class: Report
+table: report
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  participantId: int, relation(parent=participant, onDelete=Cascade)
+  incidentId: int?, relation(parent=incident, onDelete=SetNull)
+  zone: String
+  text: String
+  ### Practice events only: the simulated crowd will not confirm this one.
+  isFalseAlarm: bool?, scope=serverOnly
+  createdAt: DateTime, default=now
+indexes:
+  report_room_idx:
+    fields: roomId, incidentId

@@ -1,0 +1,7 @@
+enum: ApprovalStatus
+serialized: byName
+values:
+  - pending
+  - approved
+  - declined
+  - cancelled

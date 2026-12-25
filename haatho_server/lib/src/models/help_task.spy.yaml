@@ -1,0 +1,17 @@
+### A job the agent offered to one helper.
+class: HelpTask
+table: help_task
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  incidentId: int, relation(parent=incident, onDelete=Cascade)
+  participantId: int, relation(parent=participant, onDelete=Cascade)
+  instruction: String
+  status: TaskStatus
+  ### The helper is there but said they cannot handle it alone.
+  needsBackup: bool, default=false
+  respondBy: DateTime
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  help_task_room_idx:
+    fields: roomId, status

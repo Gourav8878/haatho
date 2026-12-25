@@ -1,0 +1,5 @@
+class: ReportReceipt
+fields:
+  ### True when the words suggest danger to life. Decided by fixed rules, not
+  ### by the model, so the phone can show the emergency number at once.
+  looksUrgent: bool

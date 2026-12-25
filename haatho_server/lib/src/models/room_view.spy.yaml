@@ -1,0 +1,24 @@
+### Everything one phone needs to draw its screen. Built per person, so guests
+### never receive other people's names or reports.
+class: RoomView
+fields:
+  room: Room
+  me: Participant
+  ### "Built-in rules", or the name of the model in use.
+  agentName: String
+  agentIsWorking: bool
+  people: List<PersonView>
+  incidents: List<Incident>
+  ### Incident id to one plain sentence on where things stand.
+  statusLines: Map<int, String>
+  reports: List<Report>
+  tasks: List<HelpTask>
+  checks: List<CrowdCheck>
+  ### Ids of checks this person has already answered.
+  answeredCheckIds: List<int>
+  announcements: List<Announcement>
+  approvals: List<Approval>
+  steps: List<AgentStep>
+  summary: EventSummary
+  ### Lets the app draw countdowns correctly even if the phone clock is off.
+  serverTime: DateTime

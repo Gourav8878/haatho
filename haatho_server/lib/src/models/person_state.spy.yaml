@@ -1,0 +1,11 @@
+### What one person's dot shows in the crowd view.
+enum: PersonState
+serialized: byName
+values:
+  - idle
+  - asked
+  - saidYes
+  - saidNo
+  - saidUnsure
+  - offered
+  - helping

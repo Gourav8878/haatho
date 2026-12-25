@@ -1,0 +1,6 @@
+enum: CheckAnswer
+serialized: byName
+values:
+  - yes
+  - no
+  - unsure

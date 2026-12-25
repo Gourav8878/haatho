@@ -1,0 +1,13 @@
+enum: StepKind
+serialized: byName
+values:
+  ### Something a person did.
+  - event
+  ### Something the agent did with one of its tools.
+  - action
+  ### The agent tried something the server refused.
+  - blocked
+  ### The agent finished its turn and says what it is waiting for.
+  - waiting
+  ### A fault, such as the model being unreachable.
+  - fault

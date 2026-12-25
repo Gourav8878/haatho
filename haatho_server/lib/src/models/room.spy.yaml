@@ -1,0 +1,26 @@
+### One event. Everything else hangs off a room.
+class: Room
+table: room
+fields:
+  ### Short code people type or scan to join.
+  code: String
+  name: String
+  zones: List<String>
+  status: RoomStatus
+  ### Practice events include a simulated crowd.
+  isPractice: bool, default=false
+  createdAt: DateTime, default=now
+  endedAt: DateTime?
+  ### When the agent should next wake up. Null means nothing is pending.
+  agentDueAt: DateTime?
+  ### Stops two agent runs working on the same room at once.
+  agentLeaseUntil: DateTime?
+  ### Last timeline entry the agent has already taken into account.
+  agentSeenStepId: int, default=0
+  modelCalls: int, default=0
+indexes:
+  room_code_idx:
+    fields: code
+    unique: true
+  room_due_idx:
+    fields: status, agentDueAt

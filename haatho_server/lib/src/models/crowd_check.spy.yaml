@@ -1,0 +1,20 @@
+### A one-tap question the agent sent to the phones in a zone.
+class: CrowdCheck
+table: crowd_check
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  incidentId: int, relation(parent=incident, onDelete=Cascade)
+  ### Null means every zone.
+  zone: String?
+  question: String
+  isOpen: bool
+  closesAt: DateTime
+  ### Who was asked, so late joiners do not change the result.
+  askedIds: List<int>
+  yes: int, default=0
+  no: int, default=0
+  unsure: int, default=0
+  createdAt: DateTime, default=now
+indexes:
+  crowd_check_room_idx:
+    fields: roomId, isOpen

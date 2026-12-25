@@ -1,0 +1,6 @@
+### What someone sees about an event before joining it.
+class: RoomPreview
+fields:
+  code: String
+  name: String
+  zones: List<String>

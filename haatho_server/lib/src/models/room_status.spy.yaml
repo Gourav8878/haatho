@@ -1,0 +1,8 @@
+### Whether the event is running, on hold, or over.
+enum: RoomStatus
+serialized: byName
+values:
+  - live
+  ### People can still report, but the agent does not act.
+  - paused
+  - ended

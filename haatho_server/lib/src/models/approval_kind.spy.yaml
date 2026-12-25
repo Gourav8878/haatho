@@ -1,0 +1,10 @@
+### What the agent is asking the organiser to decide.
+enum: ApprovalKind
+serialized: byName
+values:
+  ### Call emergency services or on-site medical staff.
+  - emergency
+  ### Send a message to every phone at the event.
+  - announceAll
+  ### Anything else the agent cannot settle on its own.
+  - decision

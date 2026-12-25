@@ -1,0 +1,6 @@
+### An error with a message that is safe to show to the user.
+exception: RoomException
+fields:
+  message: String
+  ### True when the saved session no longer works and the app should forget it.
+  signedOut: bool, default=false

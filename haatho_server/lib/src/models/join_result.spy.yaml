@@ -1,0 +1,5 @@
+class: JoinResult
+fields:
+  token: String
+  code: String
+  role: ParticipantRole

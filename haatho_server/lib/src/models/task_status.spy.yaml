@@ -1,0 +1,10 @@
+enum: TaskStatus
+serialized: byName
+values:
+  - offered
+  - accepted
+  - declined
+  ### The helper did not answer in time.
+  - expired
+  - done
+  - cancelled

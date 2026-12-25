@@ -1,0 +1,5 @@
+### Internal signal that a room has new state. Never sent to clients.
+class: RoomChanged
+serverOnly: true
+fields:
+  version: int

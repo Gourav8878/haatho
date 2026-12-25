@@ -1,0 +1,17 @@
+### Something the agent wants to do but may not do without the organiser.
+class: Approval
+table: approval
+fields:
+  roomId: int, relation(parent=room, onDelete=Cascade)
+  incidentId: int?, relation(parent=incident, onDelete=SetNull)
+  kind: ApprovalKind
+  title: String
+  detail: String
+  ### For announceAll: the exact text that goes out if approved.
+  message: String?
+  status: ApprovalStatus
+  createdAt: DateTime, default=now
+  decidedAt: DateTime?
+indexes:
+  approval_room_idx:
+    fields: roomId, status

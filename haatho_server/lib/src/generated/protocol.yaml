@@ -1,0 +1,19 @@
+crowd:
+  - report:
+  - answer:
+  - respondToTask:
+  - finishTask:
+event:
+  - create:
+  - preview:
+  - join:
+  - watch:
+  - moveTo:
+  - setHelper:
+  - leave:
+organiser:
+  - decide:
+  - closeIncident:
+  - setPaused:
+  - end:
+  - practise:
