@@ -8,8 +8,8 @@ The name comes from the Hindi *haathon-haath*: hand to hand, right away.
 
 Built for the LightHouse × Serverpod hackathon, challenge 1, **Here, Together**.
 
-- Live app: `https://haatho-team2026.serverpod.space/`
-- Demo video: `ADD LINK`
+- Live app: [https://haatho-team2026.serverpod.space/)
+- Demo video: [https://drive.google.com/file/d/1y3J4r9nXH85SRDB78u0Uj6OyXOUrKxFf/view?usp=sharing)
 
 ![The organiser's screen: the crowd as dots, two open problems and the agent's timeline](docs/organiser.png)
 
